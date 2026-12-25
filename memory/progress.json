@@ -1,0 +1,44 @@
+{
+    "objectives": [
+        "Learn Python programming",
+        "Learn Python programming from scratch",
+        "Learn Python programming from scratch",
+        "Learn Python programming from scratch",
+        "Learn Python programming from scratch"
+    ],
+    "completed_topics": [
+        "Python Functions",
+        "Prerequisites: Basic Computer Literacy and Algorithmic Thinking",
+        "Prerequisites: Basic computer literacy and logical thinking"
+    ],
+    "assessment_scores": [
+        {
+            "topic": "Python Functions",
+            "score": 4
+        },
+        {
+            "topic": "Prerequisites: Basic computer literacy and logical thinking",
+            "score": 5
+        },
+        {
+            "topic": "python functions",
+            "score": 0
+        },
+        {
+            "topic": "Python Functions",
+            "score": 0
+        },
+        {
+            "topic": "python functions",
+            "score": 0
+        },
+        {
+            "topic": "python functions",
+            "score": 0
+        }
+    ],
+    "weak_topics": [
+        "Python Recursion",
+        "python functions"
+    ]
+}
